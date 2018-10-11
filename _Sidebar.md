@@ -14,6 +14,7 @@
 * [EL LAB: Tarjetas de Expansión](https://github.com/EL-LAB/EL-LAB_MyUNO_Board/wiki/05.-EL-LAB:-Tarjetas-de-Expansi%C3%B3n)
   * [EL LAB: Battery](https://github.com/EL-LAB/EL-LAB_Battery_Board/wiki/01.-EL-LAB:-Battery)
   * [EL LAB: Storage](https://github.com/EL-LAB/EL-LAB_Storage_Board/wiki/01.-EL-LAB:-Storage)
+  * [EL LAB: SLT](https://github.com/EL-LAB/EL-LAB_SLT_Board/wiki/01.-EL-LAB:-SLT)
   * [EL LAB: Display](https://github.com/EL-LAB/EL-LAB_Display_Board/wiki/01.-EL-LAB:-Display)
 
 * [EL LAB: MyUNO vs Arduino* UNO](https://github.com/EL-LAB/EL-LAB_MyUNO_Board/wiki/06.-EL-LAB:-MyUNO-vs-Arduino*-UNO)
