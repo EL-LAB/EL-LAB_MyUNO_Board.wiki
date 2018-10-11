@@ -43,6 +43,7 @@ Está guía te ayudará a ensamblar y usar por primera vez la tarjeta **EL LAB: 
 * ¡Arma tus tarjetas!
   * EL LAB: Battery
   * EL LAB: Storage
+  * EL LAB: SLT
   * EL LAB: Display
 
 ### [EL LAB: MyUNO vs Arduino* UNO](https://github.com/EL-LAB/EL-LAB_MyUNO_Board/wiki/06.-EL-LAB:-MyUNO-vs-Arduino*-UNO)
